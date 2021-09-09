@@ -1,4 +1,4 @@
-Due to budget constraints, especially in times of a pandemic, our team has decided to use cheap readily available "robotic car" to implement the solution. The care comes equipped with the following sensors and materials:
+Due to budget constraints, especially in times of a pandemic, our team has decided to use cheap readily available "robotic car" to implement the solution. The car kit comes equipped with the following sensors and materials:
 
 * Smart Robot Car Chassis (Top + Bottom)
 * 2 x DC Gear Motor
