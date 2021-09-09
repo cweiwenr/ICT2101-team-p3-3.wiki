@@ -1,4 +1,3 @@
-# Home
 Welcome to the ICT2101-team-p3-3 wiki!
 
 [//]: # (To line break, simply add 2 spaces at the end of line)
