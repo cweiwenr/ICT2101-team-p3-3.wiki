@@ -11,5 +11,5 @@ Robotic car:
 1. Send and receive data to web portal
 
 Game idea:
-Children will giev commands to the car through the web portal to complete various task and activities. These activities includes, the car moving from one point to the other and using the car to shift various objects from one point to another.  
+Children will give commands to the car through the web portal to complete various task and activities. These activities includes, moving the car from one point to another and using the car to shift various objects from one point to another.  
 
