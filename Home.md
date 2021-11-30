@@ -4,4 +4,6 @@ Welcome to the ICT2101-team-p3-3 wiki!
 # Table of Contents
 1. [Introduction](https://github.com/cweiwenr/ICT2101-team-p3-3/wiki/Introduction)  
 2. [Materials](https://github.com/cweiwenr/ICT2101-team-p3-3/wiki/Materials-and-equipments)  
-3. [Solution Version 1](https://github.com/cweiwenr/ICT2101-team-p3-3/wiki/Solution-version-1)  
+3. [Solution Version 1](https://github.com/cweiwenr/ICT2101-team-p3-3/wiki/Solution-version-1) 
+4. [Seed Data](https://github.com/cweiwenr/ICT2101-team-p3-3/wiki/Seed-Data)
+5. [UAT Test Cases](Test Cases for User Acceptance Testing) 
